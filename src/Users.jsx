@@ -11,7 +11,7 @@ export default function Users() {
   useEffect(() => {
     setIsloading(true);
     axios
-      .get(`http://localhost:3000/users/${params.id}`)
+      .get(`https://jsonplaceholder.typicode.com/users/${params.id}`)
       .then((result) => {
         setArticle(result.data);
         setIsloading(false);

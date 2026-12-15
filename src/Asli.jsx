@@ -9,7 +9,7 @@ export default function Asli() {
   const [isloading, setIsloading] = useState(false);
   useEffect(() => {
     setIsloading(true);
-    axios.get("http://localhost:3000/users").then((result) => {
+    axios.get("https://jsonplaceholder.typicode.com/users").then((result) => {
       setArticles(result.data);
       setIsloading(false);
     });

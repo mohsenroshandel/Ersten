@@ -46,7 +46,7 @@ export default function Adduser() {
     };
 
     try {
-      await axios.post("http://localhost:3000/users", newUser);
+      await axios.post("https://jsonplaceholder.typicode.com/users", newUser);
       setMessage("کاربر جدید با موفقیت اضافه شد.");
       setForm(initialForm);
     } catch (error) {
