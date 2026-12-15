@@ -1,6 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
-import "./AddUser.css";
+import "./Adduser.css";
 
 const initialForm = {
   name: "",
