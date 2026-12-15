@@ -1,0 +1,70 @@
+* {
+  text-decoration: none;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.headercss {
+  background-color: #ffffff;
+  color: #182b3a;
+}
+.aslicss {
+  height: 500px;
+  background-color: #f7f8f8;
+}
+.sectioncss {
+  width: 100%;
+  height: 40px;
+}
+.usec {
+  border: 1px solid rgb(238, 238, 238);
+  background: #ffffff;
+  height: 30px;
+}
+.usec li {
+  width: 180px;
+  height: 20px;
+  color: #182b3a;
+  text-decoration: none;
+}
+
+.aboutcss {
+  width: 100%;
+  height: 200px;
+  background: rgb(216, 110, 225);
+}
+.userdetailcss {
+  width: 100%;
+  height: 200px;
+  background: rgb(216, 110, 225);
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  cursor: pointer;
+}
+
+nav li:hover {
+  color: #c59648;
+}
+nav li a:hover {
+  color: #c59648;
+}
+a {
+  text-decoration: none;
+  color: #182b3a;
+}
