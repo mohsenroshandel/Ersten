@@ -13,7 +13,7 @@ const initialForm = {
   website: "",
 };
 
-export default function AddUser() {
+export default function Adduser() {
   const [form, setForm] = useState(initialForm);
   const [message, setMessage] = useState("");
   const [isSaving, setIsSaving] = useState(false);
